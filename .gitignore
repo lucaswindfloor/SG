@@ -1,0 +1,16 @@
+# Build outputs
+out/
+target/
+*.class
+
+# IDE and OS
+*.iml
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Maven / Eclipse
+.settings/
+.project
+.classpath
